@@ -1,8 +1,11 @@
 # Cinematic architecture
 
-Keep V1’s static delivery model. The V2 prototype is a separate entry point
-with native video and JavaScript, and a CSS fallback with five chapter palettes.
-Keep the existing personal content reachable from the final calls to action.
+Keep V1’s static delivery model. The V2 homepage opens with the cinematic stage, built with native video and
+JavaScript and a CSS fallback with five chapter palettes. The final actions
+link directly to the work and contact sections of the same page.
+
+The page includes a noindex directive during development. Review it when
+preparing the approved production release.
 
 The pinned stage maps its parent’s scrollable distance to the full video
 duration. Scrolling in either direction updates a single seek target. The video

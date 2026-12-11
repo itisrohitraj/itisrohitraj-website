@@ -4,7 +4,7 @@ body { margin: 0; }
 a { color: inherit; text-underline-offset: .25em; }
 a:focus-visible { outline: 2px solid #8bbcff; outline-offset: .3em; }
 .site-header {
-  position: absolute; z-index: 2; inset: 1rem 1rem auto;
+  position: fixed; z-index: 2; inset: 1rem 1rem auto;
   display: flex; justify-content: space-between; padding: .85rem 1.2rem;
   background: rgb(12 17 25 / 80%); border: 1px solid #ffffff29;
   border-radius: 1rem; backdrop-filter: blur(12px);
@@ -39,3 +39,28 @@ p { max-width: 38ch; font-size: clamp(1rem, 2vw, 1.35rem); line-height: 1.55; }
   [data-video-ready] .placeholder { display: none; }
 }
 [hidden] { display: none !important; }
+
+.site-header nav { display: flex; flex-wrap: wrap; justify-content: end; gap: .4rem clamp(.65rem, 2vw, 1.5rem); }
+.site-header a { text-decoration: none; }
+.site-header a:hover { text-decoration: underline; }
+.brand { font-weight: 650; margin-right: .75rem; }
+.visually-hidden, .skip-story:not(:focus) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.skip-story:focus { position: fixed; z-index: 3; top: 5rem; left: 1rem; padding: .75rem; background: #131d30; }
+[id] { scroll-margin-top: 5rem; }
+.profile {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 5vw, 6rem); padding: clamp(3.5rem, 9vw, 9rem) clamp(1.3rem, 7vw, 8rem);
+  background: #f3f0e9; color: #182237; border-bottom: 1px solid #c8c8c5;
+}
+.profile h2 { font-size: clamp(2.65rem, 6vw, 6.8rem); }
+.profile h3 { margin: 1.4rem 0 .4rem; }
+.profile h3:first-child, .profile p:first-child { margin-top: 0; }
+.profile h3 + p { margin-top: 0; }
+.profile .intro { font-size: clamp(1.35rem, 2.8vw, 2rem); line-height: 1.32; }
+.profile a { color: #254c88; }
+.profile a:focus-visible { outline-color: #254c88; }
+.socials { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; }
+footer { padding: 2rem clamp(1.3rem, 7vw, 8rem); }
+@media (max-width: 45rem) { .profile { grid-template-columns: 1fr; } }

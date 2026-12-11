@@ -5,8 +5,8 @@ Rohit Raj’s personal site and the home of Build for Freedom.
 ## Run locally
 
 From the repository root, run `python3 -m http.server 8000`. Open
-`http://localhost:8000` for the personal site or
-`http://localhost:8000/cinematic.html` for the V2 prototype on its development branch.
+`http://localhost:8000` for the current branch’s homepage. The V2 branch opens with the cinematic
+journey and continues into the personal sections.
 The site uses static HTML, CSS and JavaScript and needs no build step or environment variables.
 
 ## Branches and deployment

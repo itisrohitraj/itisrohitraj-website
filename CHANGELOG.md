@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Added a standalone cinematic prototype and the initial media architecture.
+- Made the cinematic journey the V2 homepage, followed by the personal site.
+- Integrated the five-chapter prototype and the initial media architecture.
 - Documented the storyboard, local development, preview deployment and license.
 
 ## v1.0.0
