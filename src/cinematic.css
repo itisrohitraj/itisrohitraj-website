@@ -1,0 +1,41 @@
+:root { color-scheme: dark; font: 100% system-ui, sans-serif; background: #10131b; color: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:focus-visible { outline: 2px solid #8bbcff; outline-offset: .3em; }
+.site-header {
+  position: absolute; z-index: 2; inset: 1rem 1rem auto;
+  display: flex; justify-content: space-between; padding: .85rem 1.2rem;
+  background: rgb(12 17 25 / 80%); border: 1px solid #ffffff29;
+  border-radius: 1rem; backdrop-filter: blur(12px);
+}
+.stage { position: relative; }
+video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.chapter {
+  display: grid; align-content: end; min-height: 65svh;
+  padding: 6rem clamp(1.3rem, 7vw, 8rem) 12vh;
+  background: linear-gradient(175deg, var(--sky), var(--ground) 64%, #11141d 98%);
+}
+[data-scene="origin"] { --sky: #536887; --ground: #5a423d; }
+[data-scene="ambition"] { --sky: #64667e; --ground: #702e29; }
+[data-scene="achievement"] { --sky: #294d75; --ground: #18263d; }
+[data-scene="realisation"] { --sky: #383b53; --ground: #362639; }
+[data-scene="freedom"] { --sky: #477c92; --ground: #384c3c; }
+h1, h2 { margin: 0; font: 500 clamp(3.1rem, 9vw, 10rem)/.95 Georgia, serif; letter-spacing: -.055em; }
+p { max-width: 38ch; font-size: clamp(1rem, 2vw, 1.35rem); line-height: 1.55; }
+.placeholder { position: absolute; right: 1rem; bottom: .5rem; font-size: .75rem; color: #e5ebf4; }
+.closing {
+  display: grid; align-content: center; min-height: 85svh;
+  padding: 4rem clamp(1.3rem, 7vw, 8rem); background: #131d30;
+}
+.closing nav { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
+.closing a:first-child { color: #a0c7ff; }
+@media (prefers-reduced-motion: no-preference) {
+  .story[data-scrub] { height: 500svh; }
+  [data-scrub] .stage { position: sticky; top: 0; height: 100svh; isolation: isolate; }
+  [data-scrub] .chapter { min-height: 100%; }
+  [data-video-ready] video { opacity: 1; z-index: -1; }
+  [data-video-ready] .chapter { background: linear-gradient(0deg, #0b0e17e8, transparent 78%); }
+  [data-video-ready] .placeholder { display: none; }
+}
+[hidden] { display: none !important; }
