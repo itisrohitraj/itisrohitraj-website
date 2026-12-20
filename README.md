@@ -1,7 +1,7 @@
 # itisrohitraj.com
 
-Rohit Raj’s personal website. This release is plain HTML, CSS, and JavaScript
-with local WebP assets. It needs no dependencies, build step, or environment
+Rohit Raj’s personal website. This release is a single plain HTML page with
+one local WebP photo and Google Fonts. It needs no dependencies, build step, or environment
 variables.
 
 ## Preview and deploy
@@ -11,12 +11,13 @@ and open `http://127.0.0.1:8000/`.
 
 Deploy the desired Git tag as a static site. On Netlify, publish the
 repository root and leave the build command empty. For a manual upload, include
-`index.html`, `style.css`, `site.js`, all five WebP images, `robots.txt`, and
-`sitemap.xml` together at the site root.
+`index.html`, `rohit.webp`, `robots.txt`, and `sitemap.xml` together at the
+site root.
 
 ## Versions
 
 Annotated Git tags identify deployable snapshots. Minor versions introduce
 site updates, and patch versions cover fixes. The original release is
-`v1.0.0`. The portfolio refresh is `v1.1.0`. See the [changelog](CHANGELOG.md)
+`v1.0.0`. The portfolio refresh is `v1.1.0`. The consulting
+redesign is `v2.0.0`. See the [changelog](CHANGELOG.md)
 for release contents and the [license](LICENSE) for reuse terms.
