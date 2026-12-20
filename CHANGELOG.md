@@ -4,7 +4,8 @@
 
 - Repositioned the site around one offer: cutting Snowflake and Spark costs.
 - New homepage: hero with photo, audiences (CTO, CEO/CFO, sales), services,
-  four-step process, two case studies, about, and a cost-review call to action.
+  four-step process, three case studies (cost analytics, AI-ready
+  industrial data, a business ontology for an alcohol distributor), about, and a cost-review call to action.
 - Case study figures and the client quote are placeholders to fill in.
 - Removed the scroll-driven frames, lab concepts, `style.css` and `site.js`.
 
