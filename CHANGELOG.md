@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.0 — 2026-12-21
+
+- Broadened positioning: data that costs less, tells the truth, and is ready for AI.
+- New pages: Services, Work (with a page per case study) and Writing, plus a 404.
+- Calm, light design with one green accent, Lucide icons and an ontology diagram.
+- Added favicon, app icons and a link-preview image; tab title is now "Rohit Raj".
+
 ## 2.0.0 — 2026-12-21
 
 - Repositioned the site around one offer: cutting Snowflake and Spark costs.
